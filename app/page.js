@@ -206,10 +206,22 @@ export default function Home() {
               Software developer working on enterprise systems and exploring intelligent solutions through computer vision, deep learning and research.
             </p>
             <div className="buttons">
-              <a href="/resources/files/Mahbub_Hasan_Akash_CV.pdf" className="btn outline" download>
-                <i className="fa-solid fa-download"></i> Download CV
-              </a>
-            </div>
+  <a 
+    href="/resources/files/Mahbub_Hasan_Akash_CV.pdf" 
+    target="_blank" 
+    rel="noopener noreferrer" 
+    className="btn light"
+  >
+    <i className="fa-solid fa-eye"></i> View CV
+  </a>
+  <a 
+    href="/resources/files/Mahbub_Hasan_Akash_CV.pdf" 
+    className="btn outline" 
+    download
+  >
+    <i className="fa-solid fa-download"></i> Download CV
+  </a>
+</div>
             <div className="socials hero-socials">
               <a href="https://github.com/mahbub5467" target="_blank" rel="noopener noreferrer" title="GitHub">
                 <i className="fa-brands fa-github"></i>
