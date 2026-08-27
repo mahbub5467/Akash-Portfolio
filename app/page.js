@@ -361,8 +361,9 @@ export default function Home() {
             <div className="exp-main">
               <small>SIMEC SYSTEM LTD.</small>
               <h3>Software Support Engineer</h3>
-              <label>Civil Aviation Authority Bangladesh Enterprise ERP</label>
-              <p>Directly connected with the development, support and operational ecosystem of a large-scale enterprise ERP solution used across CAAB.</p>
+              <h5>ICT & e-Governance of CAAB</h5>
+              <p>Civil Aviation Authority Bangladesh Enterprise ERP</p>
+              <p>Connected with the development, support and operational ecosystem of a large-scale enterprise ERP solution used across CAAB.</p>
               <div className="chips">
                 <span>Enterprise ERP</span><span>Java</span><span>Spring Boot</span><span>Database</span><span>Software Support</span>
               </div>
