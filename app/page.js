@@ -321,7 +321,7 @@ export default function Home() {
               </div>
               <div className="photo-placeholder">
                 <img
-                  src="/resources/images/Profile.png"
+                  src="/resources/images/Profile.PNG"
                   alt="Md. Mahbub Hasan Akash"
                   className="profile-image"
                 />
