@@ -596,20 +596,43 @@ export default function Home() {
             </article>
 
             {/* 03: MikroTik Enterprise Network */}
+            {/* 03: MikroTik Enterprise Network */}
             <article className="project-card">
               <div className="project-art network-art">
                 <span className="project-label">MIKROTIK ROUTEROS · AAA</span>
                 <div className="network-badge">
-                  <i className="fa-solid fa-shield-halved"></i>
-                  <span>VLAN 20 · WPA2-ENTERPRISE · L7 FILTER</span>
+                  <div className="network-icon-wrap">
+                    <i className="fa-solid fa-shield-halved"></i>
+                  </div>
+                  <div className="network-tags">
+                    <span>VLAN 20</span>
+                    <span>WPA2-ENTERPRISE</span>
+                    <span>RADIUS / NPS</span>
+                    <span>L7 FILTER</span>
+                  </div>
                 </div>
               </div>
               <div className="project-body">
                 <small>03 / ENTERPRISE NETWORKING</small>
-                <h3>MikroTik-Based Enterprise Network with AAA & Content Filtering</h3>
-                <p>Designed and implemented a pilot enterprise network using MikroTik RouterOS with VLAN-based wireless segmentation, RADIUS (AAA) authentication, WPA2-Enterprise via Windows Server NPS, VLAN 20 isolation, firewall, NAT, and Layer-7 content filtering.</p>
-                <div className="chips"><span>MikroTik RouterOS</span><span>RADIUS / NPS</span><span>VLAN</span><span>Firewall & NAT</span><span>Layer-7</span></div>
-                <a href="https://github.com/mahbub5467?tab=repositories" target="_blank" rel="noopener noreferrer" className="project-link">View on GitHub →</a>
+                <h3>MikroTik Enterprise Network (AAA & Content Filtering)</h3>
+                <p>
+                  Pilot enterprise network built with MikroTik RouterOS featuring VLAN wireless segmentation, RADIUS (AAA) & WPA2-Enterprise via Windows Server NPS, VLAN 20 isolation, firewall, NAT, and Layer-7 content filtering.
+                </p>
+                <div className="chips">
+                  <span>MikroTik RouterOS</span>
+                  <span>RADIUS / NPS</span>
+                  <span>VLAN</span>
+                  <span>Firewall & NAT</span>
+                  <span>Layer-7</span>
+                </div>
+                <a
+                  href="https://github.com/mahbub5467?tab=repositories"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="project-link"
+                >
+                  View on GitHub →
+                </a>
               </div>
             </article>
 
